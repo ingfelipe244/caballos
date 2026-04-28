@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#fuenteExterna
+{
+    font-size: 25px;
+
+}
+
+.eagle-lake-regular {
+  font-family: "Eagle Lake", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.cinzel-decorative-regular {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cinzel-decorative-bold {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cinzel-decorative-black {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+#menu
+{
+background-color: #512405;
+padding: 7px;
+box-shadow: 5px 5px 30px 5px black;
+}
+#menu li
+{
+    display: inline-block;
+    list-style: none;
+    padding: 3px;
+    padding-left: 35px;
+}
+#menu a
+{
+    color:white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+#cajalogo
+{
+    background-color: #ef7829c6;
+}
+#textosInformativos
+{
+    padding: 100px;
+}
+.titulosPie
+{
+    font-size: 27px;
+    color:#512405
+}
+p:nth-child(even)
+{
+    color:red;
+}
+
+.btn-redes
+{
+    width: 40px;
+    height: 40px;
+    background-color: chartreuse;
+    transition: 0.7s;
+}
+.btn-redes:hover{
+    background-color: darkgreen;
+}
+.btn-redes:active
+{
+    transform: scale(0.95);
+}
+.correoContacto
+{
+    border: 2px solid goldenrod;
+    padding: 10px;
+    outline: none;
+}
+.correoContacto:focus
+{
+    border-color:lightblue;
+
+}
+.correoContacto:invalid
+{
+    background-color: firebrick;
+}
